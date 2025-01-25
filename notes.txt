@@ -16,3 +16,4 @@ siem export
 ir scripts
 docs
 rootkit detect
+triage script
