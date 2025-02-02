@@ -1,2 +1,3 @@
 start
 ssh hardening
+kernel hardening
