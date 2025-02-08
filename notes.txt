@@ -17,3 +17,4 @@ ir scripts
 docs
 rootkit detect
 triage script
+suid detect
