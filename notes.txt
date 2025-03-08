@@ -2,3 +2,4 @@ start
 ssh hardening
 kernel hardening
 nmap scanner
+log monitor
