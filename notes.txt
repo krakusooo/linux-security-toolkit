@@ -20,3 +20,4 @@ triage script
 suid detect
 auditd setup
 recon script
+pam config
