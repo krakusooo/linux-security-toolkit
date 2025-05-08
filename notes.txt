@@ -23,3 +23,4 @@ recon script
 pam config
 fail2ban
 arp scan
+email alerts
