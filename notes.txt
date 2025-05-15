@@ -6,3 +6,4 @@ log monitor
 iptables
 integrity check
 process monitor
+cis benchmark
