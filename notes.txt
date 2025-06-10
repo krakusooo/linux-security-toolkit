@@ -25,3 +25,4 @@ fail2ban
 arp scan
 email alerts
 user audit
+ipv6 disable
