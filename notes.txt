@@ -30,3 +30,4 @@ service enum
 race condition fix
 weekly report
 password policy
+cve lookup
