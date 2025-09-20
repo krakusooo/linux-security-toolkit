@@ -31,3 +31,4 @@ race condition fix
 weekly report
 password policy
 cve lookup
+os fingerprint
