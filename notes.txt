@@ -33,3 +33,4 @@ password policy
 cve lookup
 os fingerprint
 apparmor
+log rotate
