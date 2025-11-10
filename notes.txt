@@ -34,3 +34,4 @@ cve lookup
 os fingerprint
 apparmor
 log rotate
+disk alert
