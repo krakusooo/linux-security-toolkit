@@ -35,3 +35,4 @@ os fingerprint
 apparmor
 log rotate
 disk alert
+ssh key audit
