@@ -37,3 +37,4 @@ log rotate
 disk alert
 ssh key audit
 memory dump
+logging lib
