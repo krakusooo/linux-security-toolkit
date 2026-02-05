@@ -39,3 +39,4 @@ ssh key audit
 memory dump
 logging lib
 docker security
+k8s audit
